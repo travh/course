@@ -1,0 +1,58 @@
+[0m23:37:44.532761 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001908DAB3620>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001908EEFBED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001908EEFB890>]}
+
+
+============================== 23:37:44.537029 | b3ca67a6-166b-4c20-98ac-98f0e2e51b3e ==============================
+[0m23:37:44.537029 [info ] [MainThread]: Running with dbt=1.11.7
+[0m23:37:44.537511 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\thine\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt init', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m23:37:44.595070 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\thine\.dbt
+[0m23:37:54.402539 [error] [MainThread]: Encountered an error:
+
+[0m23:37:54.408413 [error] [MainThread]: Traceback (most recent call last):
+  File "C:\gitlocal\course\.venv\Lib\site-packages\dbt\cli\requires.py", line 182, in wrapper
+    result, success = func(*args, **kwargs)
+                      ~~~~^^^^^^^^^^^^^^^^^
+  File "C:\gitlocal\course\.venv\Lib\site-packages\dbt\cli\requires.py", line 128, in wrapper
+    return func(*args, **kwargs)
+  File "C:\gitlocal\course\.venv\Lib\site-packages\dbt\cli\main.py", line 483, in init
+    results = task.run()
+  File "C:\gitlocal\course\.venv\Lib\site-packages\dbt\task\init.py", line 324, in run
+    project_name = self.get_valid_project_name()
+  File "C:\gitlocal\course\.venv\Lib\site-packages\dbt\task\init.py", line 278, in get_valid_project_name
+    name = click.prompt("Enter a name for your project (letters, digits, underscore)")
+  File "C:\gitlocal\course\.venv\Lib\site-packages\click\termui.py", line 171, in prompt
+    value = prompt_func(prompt)
+  File "C:\gitlocal\course\.venv\Lib\site-packages\click\termui.py", line 154, in prompt_func
+    raise Abort() from None
+click.exceptions.Abort
+
+[0m23:37:54.410011 [debug] [MainThread]: Command `dbt init` failed at 23:37:54.409807 after 10.04 seconds
+[0m23:37:54.410453 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001908FFC8FC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000190900CD910>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001908ED8BDF0>]}
+[0m23:37:54.411021 [debug] [MainThread]: Flushing usage events
+[0m23:37:55.475096 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:38:12.225401 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002210866B620>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022109ABBED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022109ABB890>]}
+
+
+============================== 23:38:12.229613 | f268d8da-c00e-4242-ae78-aaf62589bd58 ==============================
+[0m23:38:12.229613 [info ] [MainThread]: Running with dbt=1.11.7
+[0m23:38:12.230121 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\thine\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'invocation_command': 'dbt init --skip-profile-setup airbnb', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m23:38:12.250759 [debug] [MainThread]: Starter project path: C:\gitlocal\course\.venv\Lib\site-packages\dbt\include\starter_project
+[0m23:38:12.267469 [info ] [MainThread]: 
+Your new dbt project "airbnb" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m23:38:12.268672 [debug] [MainThread]: Command `dbt init` succeeded at 23:38:12.268544 after 0.18 seconds
+[0m23:38:12.268953 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022109AB6B10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002210AB65130>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002210994ECF0>]}
+[0m23:38:12.269235 [debug] [MainThread]: Flushing usage events
+[0m23:38:13.262152 [debug] [MainThread]: An error was encountered while trying to flush usage events
